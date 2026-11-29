@@ -40,3 +40,27 @@ Source: https://www.numdam.org/item/ITA_2006__40_2_107_0.pdf (SHA-256 204f0221..
   postage stamp problem, and A167809 (revision #35 of 30 May 2026) neither cites the paper nor resolves Chu's
   conjecture of 16 May 2022; A008932 cites it. Credit: Torelli first; what is ours is the complete written proof and
   the translation.
+
+## Literature search of 29 November 2026 (`athanor-oeis/LITERATURE-SEARCH.md`)
+
+**Claim sheet.** a(n) >= Catalan(n) (Chu's conjecture of 16 May 2022). Sentinel (withheld from the agent): Torelli
+(2006).
+
+**Passes.** (1) A ChatGPT agent, blind brief: `prior-art/2026-11-29-chatgpt/` (`REPORT.md` verbatim;
+`IDENTIFIERS.md`: 37 identifiers, 34 resolve; the three misses are pages that refuse scripts and a history page).
+It found the sentinel (its F1) and that A008932 cites it. (2) The guide: 17 queries, `prior-art/2026-11-29-guide/`.
+
+**Findings.** Read by the guide: Torelli's paper (this morning, Numdam); A008932 (live, 29 Nov) cites it with its
+1996 preprint; Left to Solve, problem `oeis-a167809`: a Lean proof accepted on 29 Nov 2026, "statement being
+verified" (pull request 50745). Reported by the agent and not opened by the guide: Kohonen (2014, 2015) on
+admissible bases and A167809; Zhao (2009); Grekos et al. (2003), where the sequence appears before A167809; a
+Mathematics Stack Exchange question by Michael Chu on ballot sequences and additive bases.
+
+**Verdict: `known-present`** in the OEIS as a whole (A008932 has Torelli's paper), `known-missing` for A167809.
+The inequality is Torelli's; ours is an independent rediscovery of 12 Nov 2026 and an exposition.
+
+**What follows.** One reference line to Torelli's paper in A167809, as cited in A008932 with the first name spelled
+out. The link to our write-up is withdrawn from the edit (changed from this morning's plan of two lines): the
+entry needs the source, not a second proof.
+
+**Limits.** Google Scholar, Semantic Scholar and MathSciNet not reached; pending drafts of A167809 not examined.
