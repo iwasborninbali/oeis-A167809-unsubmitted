@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A167809](https://oeis.org/A167809), a(n) >= Catalan(n): follows from Torelli (2006); complete proof and translation: **verified** (2026-11-29: Torelli (2006) read by the guide: the bound follows from it; credit corrected in the repository; ready as a reference plus our write-up (29 Nov 2026 WITA)). Certificate: complete.
+- [A167809](https://oeis.org/A167809), a(n) >= Catalan(n): follows from Torelli (2006); complete proof and translation: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-present in the OEIS as a whole (A008932 cites Torelli 2006 and his 1996 preprint), missing in A167809; Left to Solve: a Lean proof accepted 29 N). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
