@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A167809](https://oeis.org/A167809), a(n) >= Catalan(n) proved (Dyck-path injection): **candidate** (2026-11-13: repository built (core c5)). Certificate: complete.
+- [A167809](https://oeis.org/A167809), a(n) >= Catalan(n): follows from Torelli (2006); complete proof and translation: **verified** (2026-11-29: Torelli (2006) read by the guide: the bound follows from it; credit corrected in the repository; ready as a reference plus our write-up (29 Nov 2026 WITA)). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
