@@ -36,8 +36,16 @@ so the map is injective, and Dyck words are counted by the Catalan numbers. The 
 reflection step was corrected on 15 November 2026 (the bad words go to words with n+1 up-steps; binomial(2n,n+1) =
 binomial(2n,n-1), so the count is unchanged). Verdict: correct.
 
+29 November 2026, the lab's guide (Claude), on the lab's server: `proof.md` read again step by step (the lemma on
+complementary pairs; bases with b_1 = 1 and b_i <= 2i - 1 are admissible; up-step positions of a Dyck word; injectivity;
+the reflection count), with the same conclusion; both programs rerun (PASS through n = 10: 4862 and 16796 images at
+n = 9 and 10 against a(9) = 47098, a(10) = 305226). Torelli's paper read (Definitions 1, 2 and 10, the passage before
+Definition 10, the Catalan count in Section 3): the bound follows from it; see `PRIOR-ART.md` for the places and the
+translation. The live entry (revision #35 of 30 May 2026) still has Chu's conjecture and no reference to Torelli.
+
 ## Verdict
 
 complete — the bound is proved (read independently by the guide and by a separate referee) and the computations are
-reproduced by programs that share no code. Not covered: no formal proof. Priority: the referee reports that the bound
-follows from Torelli (2006) by an elementary transformation; the guide has not read that paper (see PRIOR-ART.md).
+reproduced by programs that share no code. Not covered: no formal proof. Priority: the bound follows from Torelli (2006),
+confirmed by the guide's reading on 29 Nov 2026; an OEIS edit must cite Torelli's paper, and our write-up only as the
+complete proof and the translation.

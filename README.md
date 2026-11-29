@@ -37,7 +37,7 @@ The producer enumerates admissible bases through n=10. An independently written 
 
 ## Prior art and credit
 
-Chu stated the conjecture. ChatGPT supplied the injection and Claude Code reviewed it. Earlier priority has not been settled; see [PRIOR-ART.md](PRIOR-ART.md).
+Chu stated the conjecture in 2022. **The bound is not new: it follows from Mauro Torelli, *Increasing integer sequences and Goldbach's conjecture*, RAIRO Theoretical Informatics and Applications 40 (2006), 107-121 ([doi:10.1051/ita:2006017](https://doi.org/10.1051/ita:2006017)).** His "binomial sequences" (a_0 = 1, a_i <= 2i) are Goldbach sequences and are counted, by length, by the Catalan numbers; subtracting 1 from every element after the first turns them into the bases b_i <= 2i - 1 used here (the same shift relates A008932, his sequence, to A167809). The paper gives the argument as a sketch and does not state the inequality for the postage stamp problem; this repository holds a complete written proof (found independently by ChatGPT in November 2026, reviewed by Claude Code) and the translation. See [PRIOR-ART.md](PRIOR-ART.md).
 
 ## Reproduce
 
