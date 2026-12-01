@@ -1,7 +1,7 @@
 # OEIS A167809: Catalan lower bound (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 30 Nov 2026).
+**OEIS status: not submitted** (lab registry, 1 Dec 2026).
 
 - [A167809](https://oeis.org/A167809), a(n) >= Catalan(n): follows from Torelli (2006); complete proof and translation: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-present in the OEIS as a whole (A008932 cites Torelli 2006 and his 1996 preprint), missing in A167809; Left to Solve: a Lean proof accepted 29 N). Certificate: complete.
 
